@@ -19,10 +19,10 @@ I'm a web developer & code enthusiast. I love building web apps, learning new te
 ![Pygame](https://img.shields.io/badge/-Pygame-black?style=flat-square&logo=python)
 
 ## 📊 GitHub Stats
-![Kuh's GitHub stats](https://github-readme-stats.vercel.app/api?username=kukuh-imanura&show_icons=true&theme=tokyonight)
+![Kuh's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=kukuh-imanura&show_icons=true&theme=tokyonight&cache_seconds=86400)
 
 ## 🔝 Most Used Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kukuh-imanura&layout=compact&theme=tokyonight)
+![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=kukuh-imanura&layout=compact&theme=tokyonight&cache_seconds=86400)
 
 ## 👁️ Profile Views
 ![Profile views](https://komarev.com/ghpvc/?username=kukuh-imanura&color=blue)
